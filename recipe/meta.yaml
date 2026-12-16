@@ -3,7 +3,7 @@
 
 package:
   name: r-celltrackr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b2dcdf1acebb4ecedec83fa9f7c8dd7c703d59741390ca42d4edd6cdac6e2583
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
